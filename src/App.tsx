@@ -1,10 +1,9 @@
 import { useEffect, useRef, useState } from 'react'
+import { Button, Input, Label, Select } from './components/controls'
 import { IconCard } from './IconCard'
 import { icons } from './icons'
 
 const categories = [...new Set(icons.map((icon) => icon.category))].sort()
-const fieldClass =
-  'min-h-11 w-full rounded-lg border border-control bg-white px-3 text-base placeholder:text-muted'
 
 function App() {
   const [query, setQuery] = useState('')
@@ -77,7 +76,7 @@ function App() {
             />
           </a>
           <h1 className="font-serif text-4xl leading-none tracking-tight sm:text-7xl">Dev Skill Icons</h1>
-          <p className="mx-auto mt-5 max-w-md text-base text-muted sm:text-lg">
+          <p className="mx-auto mt-5 text-base text-muted sm:text-lg">
             Community-maintained SVG icons for developer portfolios and GitHub READMEs.
           </p>
         </div>
@@ -96,44 +95,22 @@ function App() {
             className="gallery-filters pointer-events-auto grid gap-4 bg-white px-2 py-3 sm:grid-cols-[1fr_14rem]"
           >
             <div>
-              <label htmlFor="icon-search" className="mb-2 block text-sm font-medium">Search icons</label>
-              <input
+              <Label htmlFor="icon-search">Search icons</Label>
+              <Input
                 id="icon-search"
                 ref={searchInput}
                 type="search"
-                className={fieldClass}
                 placeholder="Try React, Python, or Docker"
                 value={query}
                 onChange={(event) => setQuery(event.currentTarget.value)}
               />
             </div>
             <div>
-              <label htmlFor="icon-category" className="mb-2 block text-sm font-medium">Category</label>
-              <div className="relative">
-                <select
-                  id="icon-category"
-                  className={`${fieldClass} appearance-none pr-10 forced-colors:appearance-auto`}
-                  value={category}
-                  onChange={(event) => setCategory(event.currentTarget.value)}
-                >
-                  <option value="">All categories</option>
-                  {categories.map((name) => <option key={name}>{name}</option>)}
-                </select>
-                <svg
-                  aria-hidden="true"
-                  className="pointer-events-none absolute top-1/2 right-3.5 -translate-y-1/2 text-muted forced-colors:hidden"
-                  width="16"
-                  height="16"
-                  viewBox="0 0 16 16"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.5"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                >
-                  <path d="m4 6 4 4 4-4" />
-                </svg>
-              </div>
+              <Label htmlFor="icon-category">Category</Label>
+              <Select id="icon-category" value={category} onChange={(event) => setCategory(event.currentTarget.value)}>
+                <option value="">All categories</option>
+                {categories.map((name) => <option key={name} value={name}>{name}</option>)}
+              </Select>
             </div>
           </div>
         </div>
@@ -149,8 +126,7 @@ function App() {
           <div className="rounded-xl border border-line bg-white p-6">
             <h3 className="text-lg font-semibold">No matching icons</h3>
             <p className="mt-1 text-sm text-muted">Try a different search or category.</p>
-            <button
-              type="button"
+            <Button
               className="mt-2 min-h-11 cursor-pointer text-sm font-medium underline underline-offset-4"
               onClick={() => {
                 setQuery('')
@@ -159,12 +135,10 @@ function App() {
               }}
             >
               Clear filters
-            </button>
+            </Button>
           </div>
         )}
         <p className="mt-8 text-sm text-muted">
-          Icons from <a className="underline underline-offset-4" href="https://github.com/tandpfun/skill-icons">Skill Icons</a>
-          {' · '}
           <a className="underline underline-offset-4" href="/skill-icons-license.txt">MIT license</a>
         </p>
       </section>
