@@ -29,4 +29,25 @@
   .gallery-filters:not(:focus-within) {
     transition: translate 180ms ease-out;
   }
+
+  .icon-copy-check {
+    animation: icon-copy-check 1s ease-out both;
+  }
+}
+
+@keyframes icon-copy-check {
+  0% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+
+  18%, 80% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  100% {
+    opacity: 0;
+    transform: scale(1);
+  }
 }
