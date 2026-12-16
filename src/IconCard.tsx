@@ -18,11 +18,18 @@ function IconPreview({ path, label, onCopy }: { path: string; label: string; onC
 
   return (
     <Button
-      className="relative grid cursor-pointer touch-manipulation place-items-center px-3 py-5 focus-visible:-outline-offset-4"
+      className="group relative grid cursor-pointer touch-manipulation place-items-center px-3 py-5 hover:bg-hover focus-visible:-outline-offset-4 motion-safe:transition-colors motion-safe:duration-200"
       aria-label={`Copy SVG URL for ${label}`}
       onClick={() => void copy()}
     >
-      <img src={path} width="56" height="56" alt="" loading="lazy" />
+      <img
+        src={path}
+        width="56"
+        height="56"
+        alt=""
+        loading="lazy"
+        className={`motion-safe:transition-transform motion-safe:duration-200 motion-safe:ease-out ${confirmation === null ? 'motion-safe:group-hover:-translate-y-1 motion-safe:group-hover:scale-110' : ''}`}
+      />
       {confirmation !== null && (
         <span key={confirmation} aria-hidden="true" className="icon-copy-check pointer-events-none absolute grid size-14 place-items-center rounded-xl bg-accent text-white">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">

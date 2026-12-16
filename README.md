@@ -29,9 +29,32 @@ The HTML and Markdown link the icon back to the gallery. The default SVG is at `
 
 The gallery SVGs come from [Skill Icons by tandpfun](https://github.com/tandpfun/skill-icons) and include its [MIT copyright and permission notice](public/skill-icons-license.txt). Third-party logos and trademarks belong to their respective owners. Check each brand’s terms for your intended use.
 
+- **Codeberg** (`codeberg`, `codeberg-light`): Codeberg logo (`codeberg.org`) by Robert Martinez, published by Codeberg e.V. under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Codeberg and the Codeberg Logo are trademarks of Codeberg e.V.
+- **Discord** (`discord`, `discord-light`): Discord mark from supplied `discord.svg`. Discord and the Discord logo are trademarks of Discord Inc.
+- **Drupal** (`drupal`, `drupal-light`): Drupal drop logo from supplied `Drupal Drop_Blue.svg`. Drupal is a registered trademark of Dries Buytaert.
+- **Forgejo** (`forgejo`, `forgejo-light`): [Forgejo logo](https://codeberg.org/forgejo/meta/src/branch/readme/branding#logo) by [Caesar Schinas](https://caesarschinas.com/), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Forgejo name and logo trademarks belong to their respective owners.
+- **Linear** (`linear`, `linear-light`): Linear symbol from supplied `Linear_Symbol_0.svg`. Linear and the Linear logo are trademarks of Linear Orbit, Inc.
+- **REST API** (`restapi`, `restapi-light`): REST API icon from supplied `rest-api-icon.svg`.
+- **Retool** (`retool`, `retool-light`): Retool logo from supplied `retool-icon.svg`. Retool name and logo are trademarks of Retool, Inc.
+- **shadcn/ui** (`shadcn`, `shadcn-light`): shadcn/ui logo from supplied `shadcn-ui-seeklogo.svg` ([ui.shadcn.com](https://ui.shadcn.com/)). shadcn/ui name and logo belong to their respective owners.
+
 ## Contribute
 
 Request an icon or report a problem through [GitHub Issues](https://github.com/Zarons-Group/dev-skill-icons/issues). For SVG and logo sourcing conventions, see [AGENTS.md](AGENTS.md).
+
+### Preview a logo
+
+Open **Create an icon** from the gallery to upload an SVG, choose a background color, and download the finished badge. The creator processes the file in your browser.
+
+Put a symbol-only SVG in `public/work/`. After `npm ci`, run this from the project directory.
+
+```sh
+npm run icon:add
+```
+
+Enter the SVG filename (with or without `.svg`) and a background hex color. The command prints the padding and saves the centered, proportionally scaled 256 × 256 badge in `public/review/`. For example, `Example_Tool.svg` with `#242938` produces `public/review/example-tool-242938.svg`. Try another color to create another preview.
+
+Use a viewBox or pixel dimensions, outline any text, and use presentation attributes for styling. The production build excludes `public/work/` and `public/review/`. After reviewing a badge, record the source, license or permission, attribution, and trademark terms, then copy the approved SVG to `public/icons/{slug}.svg` and add its entry in `src/icons.ts`.
 
 ## Local development
 

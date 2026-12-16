@@ -25,6 +25,12 @@
   pointer-events: none;
 }
 
+.icon-preview-grid {
+  background-color: white;
+  background-image: conic-gradient(var(--color-hover) 25%, white 0 50%, var(--color-hover) 0 75%, white 0);
+  background-size: 24px 24px;
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .gallery-filters:not(:focus-within) {
     transition: translate 180ms ease-out;
