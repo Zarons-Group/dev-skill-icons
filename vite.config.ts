@@ -11,7 +11,7 @@ const reviewFolders = new Set(['work', 'review'])
 export default defineConfig({
   input: [
     resolve(import.meta.dirname, 'index.html'),
-    resolve(import.meta.dirname, 'creator/index.html'),
+    resolve(import.meta.dirname, 'icons/index.html'),
   ],
   build: { copyPublicDir: false },
   plugins: [

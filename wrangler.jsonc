@@ -2,6 +2,9 @@
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "dev-skill-icons",
   "compatibility_date": "2026-11-19",
+  // Adding routes turns workers.dev off by default; published icon URLs depend on it.
+  "workers_dev": true,
+  "routes": [{ "pattern": "skill.sen-ui.com", "custom_domain": true }],
   "assets": {
     "directory": "./dist"
   }

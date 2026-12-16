@@ -63,10 +63,10 @@ function App() {
       <header className="border-b border-line bg-hero">
         <div className="relative mx-auto max-w-7xl px-5 pt-20 pb-14 text-center sm:px-8 sm:pt-24 sm:pb-20 lg:px-12">
           <a
-            className="absolute top-5 left-5 inline-flex min-h-11 items-center rounded-lg border border-control px-4 text-sm font-semibold hover:bg-hover sm:left-8 lg:left-12"
-            href="/creator/"
+            className="absolute top-5 left-5 inline-flex min-h-11 items-center rounded-lg border border-control touch-manipulation px-4 text-sm font-semibold hover:bg-hover motion-safe:transition-colors motion-safe:duration-150 sm:left-8 lg:left-12"
+            href="https://github.com/Zarons-Group/dev-skill-icons/issues"
           >
-            Create an icon
+            Request an icon
           </a>
           <a
             className="group absolute top-5 right-5 grid size-11 place-items-center rounded-full sm:right-8 lg:right-12"

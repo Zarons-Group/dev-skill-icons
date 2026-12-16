@@ -36,8 +36,27 @@
     transition: translate 180ms ease-out;
   }
 
+  .landing-action {
+    transition: background-color 150ms ease-out, scale 150ms ease-out;
+  }
+
+  .landing-action:active {
+    scale: 0.98;
+  }
+
+  .landing-icon {
+    animation: landing-icon 400ms ease-out both;
+  }
+
   .icon-copy-check {
     animation: icon-copy-check 1s ease-out both;
+  }
+}
+
+@keyframes landing-icon {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
   }
 }
 

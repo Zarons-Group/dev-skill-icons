@@ -2,7 +2,7 @@
 
 A community-maintained SVG icon library for developer portfolios and GitHub READMEs.
 
-[Browse the icon gallery](https://dev-skill-icons.geryenkohawsen.workers.dev/)
+[Browse the icon gallery](https://skill.sen-ui.com/icons/)
 
 ## Example
 
@@ -14,7 +14,7 @@ A community-maintained SVG icon library for developer portfolios and GitHub READ
 Paste this into your GitHub README to show a React icon that links back to the gallery.
 
 ```markdown
-[![React](https://dev-skill-icons.geryenkohawsen.workers.dev/icons/react.svg)](https://dev-skill-icons.geryenkohawsen.workers.dev/)
+[![React](https://skill.sen-ui.com/icons/react.svg)](https://skill.sen-ui.com/icons/)
 ```
 
 ## Use the gallery
@@ -43,8 +43,6 @@ The gallery SVGs come from [Skill Icons by tandpfun](https://github.com/tandpfun
 Request an icon or report a problem through [GitHub Issues](https://github.com/Zarons-Group/dev-skill-icons/issues). For SVG and logo sourcing conventions, see [AGENTS.md](AGENTS.md).
 
 ### Preview a logo
-
-Open **Create an icon** from the gallery to upload an SVG, choose a background color, and download the finished badge. The creator processes the file in your browser.
 
 Put a symbol-only SVG in `public/work/`. After `npm ci`, run this from the project directory.
 

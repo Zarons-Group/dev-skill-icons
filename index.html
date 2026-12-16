@@ -1,14 +1,51 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="bg-hero">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Dev Skill Icons is a community-maintained SVG icon library for developers." />
+    <meta name="description" content="Free SVG tech icons for your GitHub README or portfolio. Pick an icon, copy its URL, and paste it in." />
+    <meta name="theme-color" content="#efe4d2" />
     <meta name="google-site-verification" content="GgHhT3QlOPpc7OlkonppJ6mIGWv-COm9jX8KemYk7eI" />
-    <title>Dev Skill Icons</title>
+    <title>Dev Skill Icons | SVG icons for READMEs and portfolios</title>
+    <link rel="stylesheet" href="/src/index.css" />
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+    <div class="mx-auto flex min-h-dvh max-w-5xl flex-col px-5 sm:px-8">
+      <main class="my-auto py-16">
+        <h1 translate="no" class="font-serif text-5xl leading-none tracking-tight text-balance sm:text-8xl">Dev Skill Icons</h1>
+        <p class="mt-6 max-w-xl text-lg text-pretty text-muted sm:text-xl">
+          Free SVG icons for your GitHub README or portfolio. Pick one, copy its URL, and paste it in.
+        </p>
+
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="/icons/" class="landing-action inline-flex min-h-12 touch-manipulation items-center rounded-lg bg-accent px-6 font-semibold text-white hover:bg-[#3e492e]">
+            Browse icons
+          </a>
+          <a href="https://github.com/Zarons-Group/dev-skill-icons/issues" class="landing-action inline-flex min-h-12 touch-manipulation items-center rounded-lg border border-control px-6 font-semibold hover:bg-hover">
+            Request an icon
+          </a>
+        </div>
+
+        <ul role="list" aria-label="Example icons" class="mt-16 grid w-fit grid-cols-4 gap-4 sm:mt-20 sm:grid-cols-8">
+          <li><img src="/icons/react.svg" width="64" height="64" alt="React" class="landing-icon size-14 sm:size-16" /></li>
+          <li><img src="/icons/typescript.svg" width="64" height="64" alt="TypeScript" class="landing-icon size-14 sm:size-16" /></li>
+          <li><img src="/icons/python.svg" width="64" height="64" alt="Python" class="landing-icon size-14 sm:size-16" /></li>
+          <li><img src="/icons/docker.svg" width="64" height="64" alt="Docker" class="landing-icon size-14 sm:size-16" /></li>
+          <li><img src="/icons/nextjs.svg" width="64" height="64" alt="Next.js" class="landing-icon size-14 sm:size-16" /></li>
+          <li><img src="/icons/tailwindcss.svg" width="64" height="64" alt="Tailwind CSS" class="landing-icon size-14 sm:size-16" /></li>
+          <li><img src="/icons/rust.svg" width="64" height="64" alt="Rust" class="landing-icon size-14 sm:size-16" /></li>
+          <li><img src="/icons/figma.svg" width="64" height="64" alt="Figma" class="landing-icon size-14 sm:size-16" /></li>
+        </ul>
+        <p class="mt-6 text-xs text-muted sm:text-sm">
+          <code translate="no" class="wrap-anywhere">https://skill.sen-ui.com/icons/react.svg</code>
+        </p>
+      </main>
+
+      <footer class="flex flex-wrap gap-x-6 text-sm text-muted">
+        <a href="https://github.com/Zarons-Group/dev-skill-icons" class="inline-flex min-h-11 items-center underline-offset-4 hover:text-ink hover:underline">GitHub</a>
+        <a href="/skill-icons-license.txt" class="inline-flex min-h-11 items-center underline-offset-4 hover:text-ink hover:underline">MIT license</a>
+        <a href="https://www.sen-ui.com/" class="inline-flex min-h-11 items-center underline-offset-4 hover:text-ink hover:underline">SenUI</a>
+      </footer>
+    </div>
   </body>
 </html>
