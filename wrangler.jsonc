@@ -1,5 +1,6 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
+  // Keep this name: it is part of the published workers.dev icon URLs.
   "name": "dev-skill-icons",
   "compatibility_date": "2026-11-19",
   // Adding routes turns workers.dev off by default; published icon URLs depend on it.

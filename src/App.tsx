@@ -70,8 +70,8 @@ function App() {
           </a>
           <a
             className="group absolute top-5 right-5 grid size-11 place-items-center rounded-full sm:right-8 lg:right-12"
-            href="https://github.com/geryenkohawsen/dev-skill-icons"
-            aria-label="View Dev Skill Icons on GitHub"
+            href="https://github.com/Zarons-Group/dev-skill-icons"
+            aria-label="View Skill Icons on GitHub"
           >
             <img
               src="/github.svg"
@@ -81,9 +81,9 @@ function App() {
               className="motion-safe:transition-transform motion-safe:duration-200 motion-safe:group-hover:scale-110 motion-safe:group-hover:-rotate-6"
             />
           </a>
-          <h1 className="font-serif text-4xl leading-none tracking-tight sm:text-7xl">Dev Skill Icons</h1>
+          <h1 className="font-serif text-4xl leading-none tracking-tight sm:text-7xl">Skill Icons</h1>
           <p className="mx-auto mt-5 text-base text-muted sm:text-lg">
-            Community-maintained SVG icons for developer portfolios and GitHub READMEs.
+            Sen UI’s community-maintained SVG icons for developer portfolios and GitHub READMEs.
           </p>
         </div>
       </header>

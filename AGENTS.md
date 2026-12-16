@@ -1,4 +1,4 @@
-# Dev Skill Icons
+# Skill Icons
 
 - Use React, TypeScript, Vite 8, Tailwind CSS 4, and Oxlint. Prefer semantic HTML, native browser features, and existing dependencies.
 - Keep hosting on Cloudflare Workers Static Assets and target $0/month. Build everything to `dist/`. Keep the project free of runtime Worker code, SSR, backends, databases, object storage, and dynamic image generation.
