@@ -42,7 +42,7 @@ The gallery SVGs come from [Skill Icons by tandpfun](https://github.com/tandpfun
 
 ## Contribute
 
-Request an icon or report a problem through [GitHub Issues](https://github.com/Zarons-Group/dev-skill-icons/issues). For SVG and logo sourcing conventions, see [AGENTS.md](AGENTS.md).
+Request an icon or report a problem through [GitHub Issues](https://github.com/Zarons-Group/sen-ui-skill-icons/issues). For SVG and logo sourcing conventions, see [AGENTS.md](AGENTS.md).
 
 ### Preview a logo
 
